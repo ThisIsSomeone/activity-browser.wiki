@@ -8,11 +8,11 @@
 - Very wide applications, good for early use in product development
 - Good at showing burden shifts, shows where the environmental impact is happening in the chain
 
-## History of the Activuty Browser
+## History of the AB (Activity Browser)
 - Most LCA applications are monolithic, there is a shift happening over time however
 - Brightway was made in python, when it was being produced Marin was at the same institute starting to use it to automate the LCA process for himself
 - This self-made Brightway tool was expanded with a user interface and evolved into the Activity Browser
-- 5 years ago the Activity Browser really started spreading, mostly used in academia but also some industrial use
+- 5 years ago the AB really started spreading, mostly used in academia but also seeing some industrial use
 - The LCA field is expanding rapidly
-- The Activity Browser is the only LCA application that works on Brightway, where a lot of the innovation is happening
-- The Activity Browser is moreso an advanced tool, harder to use and that scares off some users. Work is being done to make it easier to use (by us hopefully)
+- The AB is the only LCA application that works on Brightway, where a lot of the innovation is happening
+- The AB is moreso an advanced tool, harder to use and that scares off some users. Work is being done to make it easier to use (by us hopefully)
